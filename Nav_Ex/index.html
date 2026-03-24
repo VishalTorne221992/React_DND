@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circular Navigation Menu</title>
+    <link rel="stylesheet" href="circular-nav.css">
+</head>
+<body>
+    <div class="nav-container">
+        <!-- Center hub -->
+        <div class="nav-hub">
+            <span>Menu</span>
+        </div>
+
+        <!-- Circular navigation items -->
+        <nav class="circular-nav">
+            <a href="#home" class="nav-item" style="--angle: 0deg;">
+                <span class="icon">🏠</span>
+                <span class="label">Home</span>
+            </a>
+            <a href="#about" class="nav-item" style="--angle: 60deg;">
+                <span class="icon">ℹ️</span>
+                <span class="label">About</span>
+            </a>
+            <a href="#services" class="nav-item" style="--angle: 120deg;">
+                <span class="icon">⚙️</span>
+                <span class="label">Services</span>
+            </a>
+            <a href="#portfolio" class="nav-item" style="--angle: 180deg;">
+                <span class="icon">🎨</span>
+                <span class="label">Portfolio</span>
+            </a>
+            <a href="#contact" class="nav-item" style="--angle: 240deg;">
+                <span class="icon">✉️</span>
+                <span class="label">Contact</span>
+            </a>
+            <a href="#settings" class="nav-item" style="--angle: 300deg;">
+                <span class="icon">⚡</span>
+                <span class="label">Settings</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="circular-nav.js"></script>
+</body>
+</html>
